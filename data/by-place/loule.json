@@ -724,18 +724,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T07:38Z",
   "by": "place.loule@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Estreia da Maratona do Algarve tem cerca de sete mil inscritos nas quatro distâncias",
-   "url": "https://www.barlavento.pt/maratona-algarve-vilamoura-2026/",
-   "source": "Barlavento",
-   "date": "2026-11-30",
-   "read_at": "2026-12-01T00:41:02Z",
+   "title": "Pensões, bónus até 200 euros e subsídios de dezembro: eis o calendário de pagamentos da Segurança Social antes do Natal",
+   "url": "https://postal.pt/nacional/pensoes-bonus-ate-200-euros-e-subsidios-de-dezembro-eis-o-calendario-de-pagamentos-da-seguranca-social-antes-do-natal/",
+   "source": "Postal do Algarve",
+   "date": "2026-12-01",
+   "read_at": "2026-12-01T07:25:22Z",
    "names_place": false
   },
   "items": [
+   {
+    "title": "Pensões, bónus até 200 euros e subsídios de dezembro: eis o calendário de pagamentos da Segurança Social antes do Natal",
+    "url": "https://postal.pt/nacional/pensoes-bonus-ate-200-euros-e-subsidios-de-dezembro-eis-o-calendario-de-pagamentos-da-seguranca-social-antes-do-natal/",
+    "published": "2026-12-01T07:00Z",
+    "source": "Postal do Algarve",
+    "source_site": "https://postal.pt/",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-12-01T07:25:22Z",
+    "mentions_place": false,
+    "date": "2026-12-01"
+   },
    {
     "title": "Estreia da Maratona do Algarve tem cerca de sete mil inscritos nas quatro distâncias",
     "url": "https://www.barlavento.pt/maratona-algarve-vilamoura-2026/",
@@ -743,7 +754,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -754,7 +765,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -765,7 +776,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-12-01T00:41:05Z",
+    "read_at": "2026-12-01T07:25:22Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -776,7 +787,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-12-01T00:41:05Z",
+    "read_at": "2026-12-01T07:25:22Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -787,7 +798,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-12-01T00:41:05Z",
+    "read_at": "2026-12-01T07:25:22Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -798,7 +809,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-12-01T00:41:05Z",
+    "read_at": "2026-12-01T07:25:22Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -809,18 +820,7 @@
     "source": "Postal do Algarve",
     "source_site": "https://postal.pt/",
     "feed": "https://postal.pt/feed/",
-    "read_at": "2026-12-01T00:41:05Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Os novos caminhos da fortuna | Por José Figueiredo Santos",
-    "url": "https://postal.pt/opiniao/os-novos-caminhos-da-fortuna-por-jose-figueiredo-santos/",
-    "published": "2026-11-30T17:29Z",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/feed/",
-    "read_at": "2026-12-01T00:41:05Z",
+    "read_at": "2026-12-01T07:25:22Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -831,7 +831,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -842,7 +842,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -853,7 +853,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -864,7 +864,7 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": false,
     "date": "2026-11-30"
    }
