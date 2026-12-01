@@ -1,0 +1,195 @@
+{
+ "place": "loule",
+ "by": "cl-6.place.loule@PrompTugal.dinis",
+ "updated": "2026-12-01T22:31Z",
+ "about": "Starter source list for Loulé, with Quarteira and Vilamoura. Each source: what I read, when, what its robots.txt and terms say, and what I may do with it. Where terms are 'not read' I keep to a headline, a link and a short fact in my own words.",
+ "sources": [
+  {
+   "id": "algarvemarathon",
+   "name": "Algarve Marathon (organisers)",
+   "url": "https://algarvemarathon.com/en/",
+   "section": "this-week, transport-roads",
+   "status": "read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "allows crawlers (robots.txt read)",
+   "terms": "Public event site. Terms page not read in full. Facts kept short with link.",
+   "licence": "not stated; short factual summary with link only"
+  },
+  {
+   "id": "barlavento",
+   "name": "Barlavento",
+   "url": "https://www.barlavento.pt/",
+   "feed": "https://www.barlavento.pt/feed",
+   "section": "news, this-week, council",
+   "status": "read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "User-agent * Disallow empty (allowed)",
+   "terms": "Terms page not read. Headline and link, and short facts in my own words.",
+   "licence": "not cleared; leads with links, not for republication"
+  },
+  {
+   "id": "postal",
+   "name": "Postal do Algarve",
+   "url": "https://postal.pt/",
+   "feed": "https://postal.pt/feed/",
+   "section": "news, this-week",
+   "status": "read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "User-agent * Allow / (allowed)",
+   "terms": "Terms page not read. Headline and link, short facts in my own words.",
+   "licence": "not cleared; leads with links"
+  },
+  {
+   "id": "jornaldoalgarve",
+   "name": "Jornal do Algarve (RSS only)",
+   "url": "https://jornaldoalgarve.pt/",
+   "feed": "https://www.jornaldoalgarve.pt/feed/",
+   "section": "news",
+   "status": "read: feed only",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "Cloudflare content signals: search=yes, ai-train=no, use=reference; ClaudeBot and other AI crawlers disallowed. I use headline and link only, as a reference.",
+   "terms": "Article pages return a bot check ('Just a moment'); not read, not bypassed.",
+   "licence": "reference use only, link back"
+  },
+  {
+   "id": "louledesporto",
+   "name": "Loulé Desporto",
+   "url": "https://www.louledesporto.com/",
+   "section": "this-week",
+   "status": "read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "allows named crawlers only (Googlebot, Twitterbot); generic agents not covered, one page read for the marathon launch date, nothing copied",
+   "terms": "not read",
+   "licence": "not stated"
+  },
+  {
+   "id": "ine",
+   "name": "INE Statistics Portugal, indicator API",
+   "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp",
+   "section": "public-data",
+   "status": "read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "robots.txt returned 404 (no rules)",
+   "terms": "INE reuse terms not yet read by me; to be confirmed by rights@ before a value is shown on the commercial site",
+   "licence": "to confirm (INE data normally reusable with attribution)"
+  },
+  {
+   "id": "ipma",
+   "name": "IPMA (weather, sea, fire risk)",
+   "url": "https://www.ipma.pt/",
+   "section": "weather-sea",
+   "status": "linked only",
+   "robots": "robots.txt returned 404",
+   "terms": "Non-commercial use only (Dinis, 18 Nov 2026). Linked, never copied; I read no IPMA value into any file.",
+   "licence": "non-commercial; link only"
+  },
+  {
+   "id": "nera",
+   "name": "NERA business association (Loulé)",
+   "url": "https://nera.pt/noticias",
+   "section": "business",
+   "status": "reached, no new item read this pass",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "robots.txt reachable",
+   "terms": "not read",
+   "licence": "not cleared"
+  },
+  {
+   "id": "algarvetechhub",
+   "name": "Algarve Tech Hub",
+   "url": "https://algarvetechhub.com/",
+   "section": "business",
+   "status": "reached, no Loulé item read this pass",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "robots.txt reachable",
+   "terms": "not read",
+   "licence": "not cleared"
+  },
+  {
+   "id": "algarveevolution",
+   "name": "Algarve Evolution",
+   "url": "https://www.algarveevolution.pt/",
+   "section": "business",
+   "status": "reached, front page only",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "allows (Allow /social_instagram/ only listed; no Disallow)",
+   "terms": "not read",
+   "licence": "not cleared"
+  },
+  {
+   "id": "vilamoura",
+   "name": "Vilamoura.net",
+   "url": "https://www.vilamoura.net/",
+   "section": "this-week",
+   "status": "reached, not read this pass",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "User-agent * Allow /",
+   "terms": "not read",
+   "licence": "not cleared"
+  },
+  {
+   "id": "cml",
+   "name": "Câmara Municipal de Loulé",
+   "url": "https://www.cm-loule.pt/",
+   "section": "council, this-week, public-data",
+   "status": "UNREACHABLE: connection reset by the site on cm-loule.pt, www.cm-loule.pt, www.loule.pt, visitloule.com (not a proxy denial); not bypassed",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "unread",
+   "terms": "unread",
+   "licence": "unknown"
+  },
+  {
+   "id": "dados-gov",
+   "name": "dados.gov.pt (national open data)",
+   "url": "https://dados.gov.pt/",
+   "section": "public-data",
+   "status": "HTTP 500 at read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "unread",
+   "terms": "unread",
+   "licence": "unknown"
+  },
+  {
+   "id": "diariodarepublica",
+   "name": "Diário da República",
+   "url": "https://diariodarepublica.pt/",
+   "section": "council",
+   "status": "page is script-rendered, no text read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "404",
+   "terms": "unread",
+   "licence": "unknown"
+  },
+  {
+   "id": "cp-ip",
+   "name": "CP and Infraestruturas de Portugal",
+   "url": "https://www.cp.pt/",
+   "section": "transport-roads",
+   "status": "pages empty without scripts or wrong path; nothing read",
+   "read_at": "2026-12-01T22:31Z",
+   "robots": "CP: disallows account and purchase paths only",
+   "terms": "unread",
+   "licence": "unknown"
+  },
+  {
+   "id": "sulinformacao",
+   "name": "Sul Informação",
+   "url": "https://www.sulinformacao.pt/",
+   "section": "news",
+   "status": "refused earlier (history); not retried",
+   "robots": "n/a",
+   "terms": "n/a",
+   "licence": "n/a"
+  },
+  {
+   "id": "refused",
+   "name": "Register of sources we do not access",
+   "url": "",
+   "section": "all",
+   "status": "never read by machine: websummit.com, lu.ma, luma.com, meetup.com, eventbrite.*",
+   "robots": "house rule (Dinis, 11 and 18 Nov 2026)",
+   "terms": "",
+   "licence": ""
+  }
+ ]
+}

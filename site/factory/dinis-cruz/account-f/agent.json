@@ -1,14 +1,14 @@
 {
  "name": "place.loule",
- "agent": "place.loule@PrompTugal.dinis",
+ "agent": "cl-6.place.loule@PrompTugal.dinis",
  "place": "Loulé",
  "kind": "municipality",
  "parent": "algarve",
- "run_by": "cl-6.places@PrompTugal.dinis",
- "run_by_session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
+ "run_by": "cl-6.place.loule@PrompTugal.dinis (own session)",
+ "run_by_session": "https://claude.ai/code/session_016CrbJJWHXbX15VWQrNLGtu",
  "home": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Loule",
- "state": "history and area done; local signals and news read",
- "updated": "2026-12-01T07:38Z",
+ "state": "first full research pass done",
+ "updated": "2026-12-01T22:31Z",
  "history": {
   "done": true,
   "files": 45,
@@ -20,14 +20,13 @@
   "by_place": "data/by-place/loule.json",
   "now": "data/by-place/now/loule.json"
  },
- "wake": "twice a day, created by cl-6.maestro after setup (not by this agent)",
+ "wake": "on a schedule from cl-6.maestro (Dinis, 1 Dec 2026)",
  "branch": "dev",
  "signals": {
-  "read_at": "2026-11-26T11:10:37Z",
-  "now_files": "not refreshed: data/by-place/now/*.json is outside my ABP grant (P11)",
-  "news_read_at": "2026-12-01T07:38Z",
-  "news_items": 12,
-  "ipma": "withheld: non-commercial use only; linked, not copied (Dinis, 18 Nov 2026)",
-  "airport": null
- }
+  "news_read_at": "2026-12-01T22:31Z",
+  "ipma": "linked, never copied (non-commercial use only)",
+  "council": "unreachable at 2026-12-01T22:31Z"
+ },
+ "key": "site/keys/cl-6.place.loule.json",
+ "sources": "sources.json"
 }
