@@ -725,75 +725,64 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T22:31Z",
+  "read_at": "2026-12-01T22:34Z",
   "by": "cl-6.place.loule@PrompTugal.dinis",
-  "about": "Headlines from the place's local outlets' public feeds: headline, link, source and time read only. Leads with links, not for republication. Full list in local.local_news.",
+  "about": "Outlet names with links and read times only; no headline text (cl-6.rights ruling, 1 Dec 2026).",
   "items": [
    {
-    "title": "Loulé abre participação pública para o regulamento do Conselho Municipal de Cultura",
+    "source": "Barlavento",
     "url": "https://www.barlavento.pt/loule-participacao-publica-regulamento-conselho-municipal-cultura/",
-    "date": "2026-12-01",
-    "source": "Barlavento",
     "read_at": "2026-12-01T22:31Z",
+    "date": "2026-12-01",
     "mentions_place": true
    },
    {
-    "title": "Festa da padroeira de Quarteira junta procissões, música e leilão de ofertas",
+    "source": "Barlavento",
     "url": "https://www.barlavento.pt/festa-padroeira-quarteira-nossa-senhora-da-conceicao/",
+    "read_at": "2026-12-01T22:31Z",
     "date": "2026-12-01",
-    "source": "Barlavento",
-    "read_at": "2026-12-01T22:31Z",
     "mentions_place": true
    },
    {
-    "title": "Vilamoura prevê menos contentores de resíduos indiferenciados até 2030",
+    "source": "Postal do Algarve",
     "url": "https://postal.pt/algarve/vilamoura-preve-menos-contentores-de-residuos-indiferenciados-ate-2030/",
-    "date": "2026-11-29",
-    "source": "Postal do Algarve",
     "read_at": "2026-12-01T22:31Z",
+    "date": "2026-11-29",
     "mentions_place": true
    },
    {
-    "title": "Loulé lança plataforma digital para facilitar o acesso ao voluntariado",
+    "source": "Postal do Algarve",
     "url": "https://postal.pt/algarve/loule-lanca-plataforma-digital-para-facilitar-o-acesso-ao-voluntariado/",
-    "date": "2026-11-29",
-    "source": "Postal do Algarve",
     "read_at": "2026-12-01T22:31Z",
+    "date": "2026-11-29",
     "mentions_place": true
    },
    {
-    "title": "Projeto nascido em Loulé já envolveu mais de 7.900 alunos no debate europeu",
+    "source": "Postal do Algarve",
     "url": "https://postal.pt/politica/projeto-nascido-em-loule-ja-envolveu-mais-de-7-900-alunos-no-debate-europeu/",
+    "read_at": "2026-12-01T22:31Z",
     "date": "2026-11-29",
-    "source": "Postal do Algarve",
-    "read_at": "2026-12-01T22:31Z",
     "mentions_place": true
    },
    {
-    "title": "Feira da Serra de Natal reúne mais de 100 expositores de artesanato em Loulé",
+    "source": "Postal do Algarve",
     "url": "https://postal.pt/algarve/feira-da-serra-de-natal-reune-mais-de-100-expositores-de-artesanato-em-loule/",
-    "date": "2026-11-30",
-    "source": "Postal do Algarve",
     "read_at": "2026-12-01T22:31Z",
+    "date": "2026-11-30",
     "mentions_place": true
    },
    {
-    "title": "Estreia da Maratona do Algarve conta com sete mil inscritos de 64 países",
-    "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
-    "date": "2026-11-30",
     "source": "Jornal do Algarve (RSS)",
+    "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
     "read_at": "2026-12-01T22:31Z",
+    "date": "2026-11-30",
     "mentions_place": false
    }
   ]
  },
- "local": {
-  "read_at": "2026-12-01T22:31Z",
-  "by": "cl-6.place.loule@PrompTugal.dinis",
-  "scope": "Municipality of Loulé, including Quarteira and Vilamoura",
-  "note": "Sections written 1 Dec 2026. Every item has a URL and the time read. Facts are in my own words. Where a section has nothing fresh and sourced, it says what is missing.",
-  "this_week": {
-   "status": "filled (5 items; 1 from the organisers' own pages, 4 from press because the council site is unreachable)",
+ "sections": {
+  "week": {
+   "status": "partial",
    "items": [
     {
      "title": "Algarve Marathon: start and finish at Marina de Vilamoura, Sunday 6 December, start 08:30. Four distances (42K, 21K, 10K, 5K charity walk). Race office and expo at the Tivoli Marina Vilamoura Lakeside on 4 and 5 December, 10:00 to 19:00.",
@@ -842,15 +831,6 @@
      "organiser_page": false
     }
    ],
-   "headline_only": [
-    {
-     "title": "Presépio da Vila de Salir opens on 6 December (headline only; the article page is behind a bot check).",
-     "url": "https://jornaldoalgarve.pt/presepio-da-vila-de-salir-abre-portas-a-6-de-dezembro/",
-     "date": "2026-12-06",
-     "source": "Jornal do Algarve (RSS)",
-     "read_at": "2026-12-01T22:31Z"
-    }
-   ],
    "missing": [
     "The council's own agenda page (unreachable), so the Christmas programme dates after 6 December and the Almancil and Quarteira detail are not confirmed from the organiser.",
     "Cineteatro Louletano and the Teatro Municipal pages were unreachable; no theatre or concert listing.",
@@ -858,101 +838,72 @@
    ]
   },
   "local_news": {
-   "status": "filled from three feeds; headlines only",
-   "read_at": "2026-12-01T22:31Z",
+   "status": "filled",
    "items": [
     {
-     "title": "Loulé abre participação pública para o regulamento do Conselho Municipal de Cultura",
+     "source": "Barlavento",
      "url": "https://www.barlavento.pt/loule-participacao-publica-regulamento-conselho-municipal-cultura/",
-     "date": "2026-12-01",
-     "source": "Barlavento",
      "read_at": "2026-12-01T22:31Z",
+     "date": "2026-12-01",
      "mentions_place": true
     },
     {
-     "title": "Festa da padroeira de Quarteira junta procissões, música e leilão de ofertas",
+     "source": "Barlavento",
      "url": "https://www.barlavento.pt/festa-padroeira-quarteira-nossa-senhora-da-conceicao/",
+     "read_at": "2026-12-01T22:31Z",
      "date": "2026-12-01",
-     "source": "Barlavento",
-     "read_at": "2026-12-01T22:31Z",
      "mentions_place": true
     },
     {
-     "title": "Vilamoura prevê menos contentores de resíduos indiferenciados até 2030",
+     "source": "Postal do Algarve",
      "url": "https://postal.pt/algarve/vilamoura-preve-menos-contentores-de-residuos-indiferenciados-ate-2030/",
-     "date": "2026-11-29",
-     "source": "Postal do Algarve",
      "read_at": "2026-12-01T22:31Z",
+     "date": "2026-11-29",
      "mentions_place": true
     },
     {
-     "title": "Loulé lança plataforma digital para facilitar o acesso ao voluntariado",
+     "source": "Postal do Algarve",
      "url": "https://postal.pt/algarve/loule-lanca-plataforma-digital-para-facilitar-o-acesso-ao-voluntariado/",
-     "date": "2026-11-29",
-     "source": "Postal do Algarve",
      "read_at": "2026-12-01T22:31Z",
+     "date": "2026-11-29",
      "mentions_place": true
     },
     {
-     "title": "Projeto nascido em Loulé já envolveu mais de 7.900 alunos no debate europeu",
+     "source": "Postal do Algarve",
      "url": "https://postal.pt/politica/projeto-nascido-em-loule-ja-envolveu-mais-de-7-900-alunos-no-debate-europeu/",
+     "read_at": "2026-12-01T22:31Z",
      "date": "2026-11-29",
-     "source": "Postal do Algarve",
-     "read_at": "2026-12-01T22:31Z",
      "mentions_place": true
     },
     {
-     "title": "Feira da Serra de Natal reúne mais de 100 expositores de artesanato em Loulé",
+     "source": "Postal do Algarve",
      "url": "https://postal.pt/algarve/feira-da-serra-de-natal-reune-mais-de-100-expositores-de-artesanato-em-loule/",
-     "date": "2026-11-30",
-     "source": "Postal do Algarve",
      "read_at": "2026-12-01T22:31Z",
+     "date": "2026-11-30",
      "mentions_place": true
     },
     {
-     "title": "Estreia da Maratona do Algarve conta com sete mil inscritos de 64 países",
-     "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
-     "date": "2026-11-30",
      "source": "Jornal do Algarve (RSS)",
+     "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
      "read_at": "2026-12-01T22:31Z",
+     "date": "2026-11-30",
      "mentions_place": false
     }
    ],
-   "summaries": {
-    "vilamoura_zero_waste": "Per the environmental association ZERO (reported 29 November), Vilamoura applied to the European Zero Waste Cities certification, planning more door-to-door collection and fewer general-waste bins by 2030; general waste was about 69% of what was collected there in 2025."
-   },
    "missing": [
     "Sul Informação, Regiao Sul and the council's news page were not read (refused or unreachable)."
    ]
   },
   "council": {
-   "status": "GAP: the council's site (cm-loule.pt) resets our connection, so no first-hand decision or notice was read.",
-   "from_press": [
-    {
-     "title": "The council opened public participation on the rules of the future Municipal Council of Culture, part of the Loulé 2034 cultural strategy; proposals are sent by email to the council.",
-     "url": "https://www.barlavento.pt/loule-participacao-publica-regulamento-conselho-municipal-cultura/",
-     "date": "2026-12-01",
-     "source": "Barlavento",
-     "read_at": "2026-12-01T22:31Z"
-    },
-    {
-     "title": "The council presents the Loulé Voluntário platform on 2 December in Vilamoura.",
-     "url": "https://postal.pt/algarve/loule-lanca-plataforma-digital-para-facilitar-o-acesso-ao-voluntariado/",
-     "date": "2026-12-02",
-     "source": "Postal do Algarve",
-     "read_at": "2026-12-01T22:31Z"
-    }
-   ],
-   "leads_not_read": [
-    "A search summary said the council holds its meetings fortnightly on Wednesdays at 14:30 and lists one on 2 December; the page was not read, so it is not stated as fact.",
-    "A search summary pointed to a Diário da República notice (Aviso 946/2026) on the Loulé PDM review; the page needs scripts and gave no text."
-   ],
+   "status": "gap",
+   "items": [],
    "missing": [
-    "Meeting agendas, minutes and deliberations; planning and public-works notices; the council's open data. Needs a route to cm-loule.pt (cl-6.security or Dinis to say whether to try another network, or whether the site blocks automated reads)."
+    "The council's own site (cm-loule.pt) refuses our connection; per cl-6.security and cl-6.rights ruling of 1 Dec 2026 it is not worked round.",
+    "Meeting agendas, minutes, deliberations, planning and public-works notices, and open data. Routes to try: dados.gov.pt (HTTP 500 on 1 Dec), the municipality's open-data page if published, licensed republishers, a written request drafted by rights and sent by a person."
    ]
   },
-  "transport_roads": {
-   "status": "one fresh sourced item; the rest is a gap",
+  "transport": {
+   "status": "partial",
    "items": [
     {
      "title": "Algarve Marathon, Sunday 6 December: road closures and restrictions in Vilamoura and Quarteira from 06:30 to 14:45, in four zones (A 06:30 to 11:00, B 06:30 to 14:45, C 08:00 to 12:45, D 08:45 to 14:00). The organisers say these are operational estimates and roads reopen as the races pass, on the police's instructions. Street-level zone list and map on the organisers' page.",
@@ -970,32 +921,35 @@
    ]
   },
   "weather_sea": {
-   "status": "linked only (IPMA is non-commercial; no reading is copied)",
-   "links": [
+   "status": "linked",
+   "items": [
     {
      "label": "IPMA weather warnings",
-     "url": "https://www.ipma.pt/pt/otempo/prev.eventos.adversos/"
+     "url": "https://www.ipma.pt/pt/otempo/prev.eventos.adversos/",
+     "read_at": "2026-12-01T22:34Z"
     },
     {
      "label": "IPMA observations (Loulé station)",
-     "url": "https://www.ipma.pt/en/otempo/obs.superficie/"
+     "url": "https://www.ipma.pt/en/otempo/obs.superficie/",
+     "read_at": "2026-12-01T22:34Z"
     },
     {
      "label": "IPMA fire risk by municipality",
-     "url": "https://www.ipma.pt/en/riscoincendio/rcm.pt/"
+     "url": "https://www.ipma.pt/en/riscoincendio/rcm.pt/",
+     "read_at": "2026-12-01T22:34Z"
     },
     {
      "label": "Weather on PrompTugal",
-     "url": "https://weather.promptugal.news/"
+     "url": "https://weather.promptugal.news/",
+     "read_at": "2026-12-01T22:34Z"
     }
    ],
-   "checked_at": "2026-12-01T22:31Z",
    "missing": [
     "Sea state and beach water quality: no page chosen yet. IPMA's sea pages and the APA bathing-water site are candidates; terms to be read first."
    ]
   },
-  "business_ai": {
-   "status": "nothing new and sourced this week; older items kept",
+  "business": {
+   "status": "partial",
    "items": [
     {
      "title": "A start-up created in Loulé, Closure (support for bereaved families), took second place worldwide at the Techstars Global Pitch Competition on 13 May 2026, after winning the local Startup Weekend Women in Loulé in March. Not described as AI.",
@@ -1019,7 +973,7 @@
    ]
   },
   "public_data": {
-   "status": "one INE value; council open data unreachable",
+   "status": "partial",
    "items": [
     {
      "label": "Resident population estimate, Loulé, 2023",
