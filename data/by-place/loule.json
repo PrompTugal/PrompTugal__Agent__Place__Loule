@@ -725,7 +725,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T22:34Z",
+  "read_at": "2026-12-02T01:16Z",
   "by": "cl-6.place.loule@PrompTugal.dinis",
   "about": "Outlet names with links and read times only; no headline text (cl-6.rights ruling, 1 Dec 2026).",
   "items": [
@@ -741,6 +741,27 @@
     "url": "https://www.barlavento.pt/festa-padroeira-quarteira-nossa-senhora-da-conceicao/",
     "read_at": "2026-12-01T22:31Z",
     "date": "2026-12-01",
+    "mentions_place": true
+   },
+   {
+    "source": "Postal do Algarve",
+    "url": "https://postal.pt/algarve/feira-da-serra-de-natal-reune-mais-de-100-expositores-de-artesanato-em-loule/",
+    "read_at": "2026-12-01T22:31Z",
+    "date": "2026-11-30",
+    "mentions_place": true
+   },
+   {
+    "source": "Jornal do Algarve (RSS)",
+    "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
+    "read_at": "2026-12-01T22:31Z",
+    "date": "2026-11-30",
+    "mentions_place": false
+   },
+   {
+    "source": "Postal do Algarve",
+    "url": "https://postal.pt/algarve/presepio-tradicional-de-salir-regressa-este-domingo-com-o-contributo-de-dezenas-de-voluntarios/",
+    "read_at": "2026-12-02T01:16Z",
+    "date": "2026-11-30",
     "mentions_place": true
    },
    {
@@ -763,20 +784,6 @@
     "read_at": "2026-12-01T22:31Z",
     "date": "2026-11-29",
     "mentions_place": true
-   },
-   {
-    "source": "Postal do Algarve",
-    "url": "https://postal.pt/algarve/feira-da-serra-de-natal-reune-mais-de-100-expositores-de-artesanato-em-loule/",
-    "read_at": "2026-12-01T22:31Z",
-    "date": "2026-11-30",
-    "mentions_place": true
-   },
-   {
-    "source": "Jornal do Algarve (RSS)",
-    "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
-    "read_at": "2026-12-01T22:31Z",
-    "date": "2026-11-30",
-    "mentions_place": false
    }
   ]
  },
@@ -856,6 +863,27 @@
     },
     {
      "source": "Postal do Algarve",
+     "url": "https://postal.pt/algarve/feira-da-serra-de-natal-reune-mais-de-100-expositores-de-artesanato-em-loule/",
+     "read_at": "2026-12-01T22:31Z",
+     "date": "2026-11-30",
+     "mentions_place": true
+    },
+    {
+     "source": "Jornal do Algarve (RSS)",
+     "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
+     "read_at": "2026-12-01T22:31Z",
+     "date": "2026-11-30",
+     "mentions_place": false
+    },
+    {
+     "source": "Postal do Algarve",
+     "url": "https://postal.pt/algarve/presepio-tradicional-de-salir-regressa-este-domingo-com-o-contributo-de-dezenas-de-voluntarios/",
+     "read_at": "2026-12-02T01:16Z",
+     "date": "2026-11-30",
+     "mentions_place": true
+    },
+    {
+     "source": "Postal do Algarve",
      "url": "https://postal.pt/algarve/vilamoura-preve-menos-contentores-de-residuos-indiferenciados-ate-2030/",
      "read_at": "2026-12-01T22:31Z",
      "date": "2026-11-29",
@@ -874,24 +902,13 @@
      "read_at": "2026-12-01T22:31Z",
      "date": "2026-11-29",
      "mentions_place": true
-    },
-    {
-     "source": "Postal do Algarve",
-     "url": "https://postal.pt/algarve/feira-da-serra-de-natal-reune-mais-de-100-expositores-de-artesanato-em-loule/",
-     "read_at": "2026-12-01T22:31Z",
-     "date": "2026-11-30",
-     "mentions_place": true
-    },
-    {
-     "source": "Jornal do Algarve (RSS)",
-     "url": "https://jornaldoalgarve.pt/estreia-da-maratona-do-algarve-conta-com-sete-mil-inscritos-de-64-paises/",
-     "read_at": "2026-12-01T22:31Z",
-     "date": "2026-11-30",
-     "mentions_place": false
     }
    ],
    "missing": [
-    "Sul Informação, Regiao Sul and the council's news page were not read (refused or unreachable)."
+    "Sul Informação and Jornal do Algarve home pages refuse us (403), not worked round; the Jornal do Algarve feed is held until rights checks it.",
+    "Algarve Daily News feed returned no items.",
+    "The Barlavento and Postal feeds hold only the last 1 to 2 days, so older items in the 7-day window come only from my earlier reads.",
+    "No council feed."
    ]
   },
   "council": {

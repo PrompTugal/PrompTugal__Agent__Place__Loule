@@ -1,7 +1,7 @@
 {
  "place": "loule",
  "by": "cl-6.place.loule@PrompTugal.dinis",
- "updated": "2026-12-01T22:31Z",
+ "updated": "2026-12-02T01:16Z",
  "about": "Starter source list for Loulé, with Quarteira and Vilamoura. Each source: what I read, when, what its robots.txt and terms say, and what I may do with it. Where terms are 'not read' I keep to a headline, a link and a short fact in my own words.",
  "sources": [
   {
@@ -19,13 +19,20 @@
    "id": "barlavento",
    "name": "Barlavento",
    "url": "https://www.barlavento.pt/",
-   "feed": "https://www.barlavento.pt/feed",
+   "feed": "https://www.barlavento.pt/feed/",
    "section": "news, this-week, council",
    "status": "read",
    "read_at": "2026-12-01T22:31Z",
    "robots": "User-agent * Disallow empty (allowed)",
    "terms": "Terms page not read. Headline and link, and short facts in my own words.",
-   "licence": "not cleared; leads with links, not for republication"
+   "licence": "not cleared; leads with links, not for republication",
+   "feed_owner": "Barlavento Open Media",
+   "feed_found_on": "link rel=alternate on https://www.barlavento.pt/",
+   "feed_read_at": "2026-12-02T01:16Z",
+   "feed_robots": "User-agent * Disallow: (empty), allowed",
+   "feed_terms": "site terms not read; rights to check",
+   "feed_items_seen": 10,
+   "feed_span": "1 Dec 2026 only (10 items)"
   },
   {
    "id": "postal",
@@ -37,7 +44,14 @@
    "read_at": "2026-12-01T22:31Z",
    "robots": "User-agent * Allow / (allowed)",
    "terms": "Terms page not read. Headline and link, short facts in my own words.",
-   "licence": "not cleared; leads with links"
+   "licence": "not cleared; leads with links",
+   "feed_owner": "Postal do Algarve",
+   "feed_found_on": "link rel=alternate on https://postal.pt/",
+   "feed_read_at": "2026-12-02T01:16Z",
+   "feed_robots": "User-agent * Allow /",
+   "feed_terms": "site terms not read; rights to check",
+   "feed_items_seen": 50,
+   "feed_span": "30 Nov to 1 Dec 2026 (50 items)"
   },
   {
    "id": "jornaldoalgarve",
@@ -45,11 +59,16 @@
    "url": "https://jornaldoalgarve.pt/",
    "feed": "https://www.jornaldoalgarve.pt/feed/",
    "section": "news",
-   "status": "read: feed only",
+   "status": "feed read 1 Dec; home page 403 on 2 Dec (not worked round)",
    "read_at": "2026-12-01T22:31Z",
    "robots": "Cloudflare content signals: search=yes, ai-train=no, use=reference; ClaudeBot and other AI crawlers disallowed. I use headline and link only, as a reference.",
    "terms": "Article pages return a bot check ('Just a moment'); not read, not bypassed.",
-   "licence": "reference use only, link back"
+   "licence": "reference use only, link back",
+   "feed_owner": "Jornal do Algarve",
+   "feed_found_on": "NOT verified: the home page returns 403 on 2 Dec, so I cannot see the link it advertises; I read this feed on 1 Dec only",
+   "feed_read_at": "2026-12-01T22:24Z",
+   "feed_robots": "Content-Signal search=yes, ai-train=no, use=reference; AI crawlers disallowed",
+   "feed_terms": "reference use only; held until rights checks; not read at the 2 Dec wake"
   },
   {
    "id": "louledesporto",
@@ -176,10 +195,12 @@
    "name": "Sul Informação",
    "url": "https://www.sulinformacao.pt/",
    "section": "news",
-   "status": "refused earlier (history); not retried",
-   "robots": "n/a",
+   "status": "REFUSED: home page 403 on 2 Dec 2026; no feed link visible, none guessed; not worked round",
+   "robots": "Content-Signal search=yes, ai-train=no, use=reference; AI crawlers disallowed",
    "terms": "n/a",
-   "licence": "n/a"
+   "licence": "n/a",
+   "feed": null,
+   "read_at": "2026-12-02T01:16Z"
   },
   {
    "id": "refused",
@@ -190,6 +211,38 @@
    "robots": "house rule (Dinis, 11 and 18 Nov 2026)",
    "terms": "",
    "licence": ""
+  },
+  {
+   "id": "algarveprimeiro",
+   "name": "Algarve Primeiro",
+   "url": "https://www.algarveprimeiro.com/",
+   "section": "news",
+   "feed": null,
+   "status": "home page read 2 Dec; no feed link advertised, none guessed",
+   "robots": "User-agent * Disallow: /admin/",
+   "read_at": "2026-12-02T01:16Z"
+  },
+  {
+   "id": "algarvedailynews",
+   "name": "Algarve Daily News (English)",
+   "url": "https://www.algarvedailynews.com/",
+   "feed": "https://algarvedailynews.com/?format=feed&type=rss",
+   "feed_owner": "Algarve Daily News",
+   "feed_found_on": "link rel=alternate on the home page",
+   "feed_read_at": "2026-12-02T01:16Z",
+   "section": "news",
+   "status": "feed advertised but returned zero items on 2 Dec 2026",
+   "robots": "/robots.txt answered 301, rules not read",
+   "terms": "not read",
+   "licence": "not cleared"
+  },
+  {
+   "id": "cml-feed",
+   "name": "Câmara Municipal de Loulé feed",
+   "url": "",
+   "section": "council",
+   "status": "none: the council site is a refusal (connection reset), so no feed could be looked for; not worked round",
+   "read_at": "2026-12-02T01:16Z"
   }
  ]
 }
