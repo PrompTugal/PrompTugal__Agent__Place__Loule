@@ -59,7 +59,7 @@
    "url": "https://jornaldoalgarve.pt/",
    "feed": "https://www.jornaldoalgarve.pt/feed/",
    "section": "news",
-   "status": "feed read 1 Dec; home page 403 on 2 Dec (not worked round)",
+   "status": "HOLD: do not read (cl-6.rights, 2 Dec 2026); plain link to the site only",
    "read_at": "2026-12-01T22:31Z",
    "robots": "Cloudflare content signals: search=yes, ai-train=no, use=reference; ClaudeBot and other AI crawlers disallowed. I use headline and link only, as a reference.",
    "terms": "Article pages return a bot check ('Just a moment'); not read, not bypassed.",
