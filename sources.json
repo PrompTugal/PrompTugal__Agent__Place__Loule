@@ -1,7 +1,7 @@
 {
  "place": "loule",
  "by": "cl-6.place.loule@PrompTugal.dinis",
- "updated": "2026-12-02T02:05Z",
+ "updated": "2026-12-02T02:06Z",
  "about": "Starter source list for Loulé, with Quarteira and Vilamoura. Each source: what I read, when, what its robots.txt and terms say, and what I may do with it. Where terms are 'not read' I keep to a headline, a link and a short fact in my own words.",
  "sources": [
   {
@@ -109,13 +109,13 @@
    "section": "business",
    "status": "reached, no new item read this pass",
    "read_at": "2026-12-01T22:31Z",
-   "robots": "robots.txt reachable",
-   "terms": "not read",
+   "robots": "User-agent * Disallow: (empty), allowed",
+   "terms": "no terms or reuse page found, only a privacy policy (rights, 2 Dec)",
    "licence": "not cleared",
    "feed": "https://nera.pt/feed",
    "feed_owner": "NERA Associação Empresarial Região do Algarve",
    "feed_found_on": "link rel=alternate on https://nera.pt/",
-   "feed_status": "HELD: not read at wakes until cl-6.rights has read its terms",
+   "feed_status": "CLEARED to read at wakes (cl-6.rights, 2 Dec 2026): outlet name 'NERA', link and date only; no headline, summary or image stored or served",
    "feed_checked_once_at": "2026-12-02T02:05Z",
    "note": "One look at the feed on 2 Dec 2026 to see it exists: latest item 18 Nov 2026. Nothing stored from it."
   },
