@@ -1,0 +1,5 @@
+{
+ "town": "loule",
+ "note": "Request-level detail (bytes, sha256) was not kept by the earlier session; entries are host level, from hosts-read.md. From now every request gets a full entry.",
+ "searches": []
+}
