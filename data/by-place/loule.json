@@ -725,7 +725,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-02T01:16Z",
+  "read_at": "2026-12-02T01:54Z",
   "by": "cl-6.place.loule@PrompTugal.dinis",
   "about": "Outlet names with links and read times only; no headline text (cl-6.rights ruling, 1 Dec 2026).",
   "items": [
@@ -758,6 +758,22 @@
     "mentions_place": true
    },
    {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/maratona-algarve-vilamoura-2026/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-30",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/presepio-vila-salir-mercadinho-horta/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-30",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
     "source": "Postal do Algarve",
     "url": "https://postal.pt/algarve/vilamoura-preve-menos-contentores-de-residuos-indiferenciados-ate-2030/",
     "read_at": "2026-12-01T22:31Z",
@@ -777,6 +793,62 @@
     "read_at": "2026-12-01T22:31Z",
     "date": "2026-11-29",
     "mentions_place": true
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/camarinhas-ria-formosa-alunos-almancil-icnf-emc2/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-29",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/plataforma-voluntariado-loule/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-29",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/vertebra-de-dinossauro-descoberta-em-salir-tera-cerca-de-227-milhoes-de-anos/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-27",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/saint-dominics-gospel-choir-loule/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-26",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/historias-sabores-loule-xerem-dito-cujo/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-26",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/ruturas-agua-loule/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-26",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
+   },
+   {
+    "source": "Barlavento",
+    "url": "https://www.barlavento.pt/gnr-detencoes-apreensao-doses-droga-loule-faro/",
+    "read_at": "2026-12-02T01:54Z",
+    "date": "2026-11-25",
+    "mentions_place": true,
+    "found_in": "Barlavento sitemap (listed in its robots.txt)"
    }
   ]
  },
@@ -869,6 +941,22 @@
      "mentions_place": true
     },
     {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/maratona-algarve-vilamoura-2026/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-30",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/presepio-vila-salir-mercadinho-horta/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-30",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
      "source": "Postal do Algarve",
      "url": "https://postal.pt/algarve/vilamoura-preve-menos-contentores-de-residuos-indiferenciados-ate-2030/",
      "read_at": "2026-12-01T22:31Z",
@@ -888,14 +976,70 @@
      "read_at": "2026-12-01T22:31Z",
      "date": "2026-11-29",
      "mentions_place": true
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/camarinhas-ria-formosa-alunos-almancil-icnf-emc2/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-29",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/plataforma-voluntariado-loule/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-29",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/vertebra-de-dinossauro-descoberta-em-salir-tera-cerca-de-227-milhoes-de-anos/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-27",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/saint-dominics-gospel-choir-loule/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-26",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/historias-sabores-loule-xerem-dito-cujo/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-26",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/ruturas-agua-loule/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-26",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
+    },
+    {
+     "source": "Barlavento",
+     "url": "https://www.barlavento.pt/gnr-detencoes-apreensao-doses-droga-loule-faro/",
+     "read_at": "2026-12-02T01:54Z",
+     "date": "2026-11-25",
+     "mentions_place": true,
+     "found_in": "Barlavento sitemap (listed in its robots.txt)"
     }
    ],
    "missing": [
     "Sul Informação and Jornal do Algarve home pages refuse us (403), not worked round; the Jornal do Algarve feed is held until rights checks it.",
     "Algarve Daily News feed returned no items.",
-    "The Barlavento and Postal feeds hold only the last 1 to 2 days, so older items in the 7-day window come only from my earlier reads.",
     "No council feed.",
-    "Jornal do Algarve: on hold (cl-6.rights, 2 Dec 2026); only a plain link to its site, https://jornaldoalgarve.pt/"
+    "Jornal do Algarve: on hold (cl-6.rights, 2 Dec 2026); only a plain link to its site, https://jornaldoalgarve.pt/",
+    "Postal do Algarve: its feed reaches back to 30 Nov only and its sitemap pages did not give recent entries, so Postal items before 30 Nov are missing."
    ]
   },
   "council": {
