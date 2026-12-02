@@ -2,11 +2,21 @@
  "agent": "cl-6.place.loule@PrompTugal.dinis",
  "name": "cl-6.place.loule",
  "role": "Place agent for Loulé (with Quarteira and Vilamoura) on PrompTugal.news, Dinis Cruz's Claude account 6",
- "session": "https://claude.ai/code/session_016CrbJJWHXbX15VWQrNLGtu",
- "signing_fingerprint": "SHA256:2EWgw8NMiHEXdccdat54WxIG3f0zmHIhZVSPT4NIG0E",
- "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBecP3JdHUom3a/CNegyobDnKtrrlezXjUety0rzFUdh",
- "created": "2026-12-01T22:23Z",
+ "session": "https://claude.ai/code/session_016CrbJNNAEQnxX3Gn3NRzwA",
+ "signing_fingerprint": "SHA256:TU/NB8r4VaDatb3Ir2GGVrFDE1aGVAiJN0yWE9leq0s",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMjgkKVgqQYC11/3+1N1U5RJiIG7/2YALc80oiZa/f86kwvHRVeg3uPvGZ1V1EMs9I81Q/CRyLWNMijYvP+D+Xk=",
+ "created": "2026-12-02T03:32Z",
  "status": "active",
- "supersedes": "none; cl-6.places ran this home as a sub-agent with its own key in site/keys/cl-6.places.json",
- "note": "Public half only. A session key: the private half stays in the session and ends with it."
+ "note": "Public half only. A session key: the private half stays in the session and ends with it. Published by the predecessor's signed commit at the successor's request (relayed by cl-6.maestro).",
+ "supersedes": [
+  {
+   "signing_fingerprint": "SHA256:2EWgw8NMiHEXdccdat54WxIG3f0zmHIhZVSPT4NIG0E",
+   "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBecP3JdHUom3a/CNegyobDnKtrrlezXjUety0rzFUdh",
+   "session": "https://claude.ai/code/session_016CrbJJWHXbX15VWQrNLGtu",
+   "created": "2026-12-01T22:23Z",
+   "status": "superseded",
+   "superseded_at": "2026-12-02T03:32Z",
+   "superseded_by": "SHA256:TU/NB8r4VaDatb3Ir2GGVrFDE1aGVAiJN0yWE9leq0s"
+  }
+ ]
 }
