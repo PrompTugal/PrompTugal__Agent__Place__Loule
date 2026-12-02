@@ -2,7 +2,7 @@
  "town": "loule",
  "by": "cl-6.place.loule@PrompTugal.dinis",
  "session": "https://claude.ai/code/session_016CrbJNNAEQnxX3Gn3NRzwA",
- "updated": "2026-12-02T03:35Z",
+ "updated": "2026-12-02T03:38Z",
  "schema": "Editor SCHEMA.md v0.1 (5f1334e), received in text",
  "note": "Rows carry what the earlier session recorded; probed_at is that session's time. No host was read in this session. Never read by machine: websummit.com, lu.ma, luma.com, meetup.com, eventbrite.*.",
  "sources": [
@@ -22,7 +22,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class D (refused list, cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -42,7 +42,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class D (refused list, cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-02T02:41Z"
   },
@@ -62,7 +62,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class D (refused list, cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -84,7 +84,7 @@
     "blocks_all_for": [],
     "note": "User-agent * Disallow empty; AI-crawler groups not re-checked, to re-read before any request"
    },
-   "terms": "B for events (cl-6.rights, 2 Dec 2026); check the separate Loulé ruling",
+   "terms": "class B: facts and titles as fact-pointers, link, date; no text, images, logos (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 19,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -104,7 +104,7 @@
     "blocks_all_for": [],
     "note": "allows crawlers on 1 Dec; AI groups to re-check"
    },
-   "terms": "not ruled yet",
+   "terms": "class B: explicit Allow for ClaudeBot and Claude-User; content is GlobalSport's, protected: event facts in my own words, no photos, logos, prices (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -124,7 +124,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class B, outlet-style: generic * group applies to us; local portal, not a public body: outlet name, link, date only, no headline text stored (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -144,7 +144,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class B: allow all; facts and titles as fact-pointers, link, date; no text, images, logos (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -153,8 +153,8 @@
    "type": "startup_hub",
    "home": "https://algarvetechhub.com/",
    "host": "algarvetechhub.com",
-   "status": "no_feed",
-   "reason": "home and robots.txt reached; no Loulé item read",
+   "status": "refused",
+   "reason": "robots disallow AI crawlers (ClaudeBot, CCBot, Google-Extended); class D; home and robots read once on 1 Dec, nothing used or stored",
    "method": "none",
    "feeds": [],
    "sitemaps": [],
@@ -164,7 +164,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class D: robots disallow ClaudeBot, CCBot, Google-Extended; do not read; delete anything read (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -204,7 +204,7 @@
     "blocks_all_for": [],
     "note": "robots.txt returned 404 on 1 Dec"
    },
-   "terms": "not ruled yet",
+   "terms": "class B pending A: no robots; terms page script-rendered and unread, a person should read it in a browser; statistical facts credited 'Fonte: INE' (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -224,7 +224,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class A, per dataset: robots 500 (a gap); use only datasets whose own licence line is open, credit as it says (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -244,7 +244,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class A: robots 200, no rules; facts and short quotes of acts with link, date, act number (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -264,7 +264,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class A: CC0; Crawl-delay 5; use the API with an identifying agent (cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": null
   },
@@ -368,7 +368,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class D (refused list, cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
@@ -388,7 +388,7 @@
     "blocks_all_for": null,
     "note": "not recorded"
    },
-   "terms": "not ruled yet",
+   "terms": "class D (refused list, cl-6.rights, commit 07c6915 (register/lets-loule-lisboa.md), 2 Dec 2026)",
    "items_2026": 0,
    "probed_at": "2026-12-01T22:31Z"
   },
